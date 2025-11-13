@@ -1,0 +1,41 @@
+# cmake files support debug production
+include("${CMAKE_CURRENT_LIST_DIR}/rule.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/file.cmake")
+
+set(Simulator_turn_signals_default_library_list )
+
+# Handle files with suffix (s|as|asm|AS|ASM|As|aS|Asm), for group default-XC8
+if(Simulator_turn_signals_default_default_XC8_FILE_TYPE_assemble)
+add_library(Simulator_turn_signals_default_default_XC8_assemble OBJECT ${Simulator_turn_signals_default_default_XC8_FILE_TYPE_assemble})
+    Simulator_turn_signals_default_default_XC8_assemble_rule(Simulator_turn_signals_default_default_XC8_assemble)
+    list(APPEND Simulator_turn_signals_default_library_list "$<TARGET_OBJECTS:Simulator_turn_signals_default_default_XC8_assemble>")
+endif()
+
+# Handle files with suffix S, for group default-XC8
+if(Simulator_turn_signals_default_default_XC8_FILE_TYPE_assemblePreprocess)
+add_library(Simulator_turn_signals_default_default_XC8_assemblePreprocess OBJECT ${Simulator_turn_signals_default_default_XC8_FILE_TYPE_assemblePreprocess})
+    Simulator_turn_signals_default_default_XC8_assemblePreprocess_rule(Simulator_turn_signals_default_default_XC8_assemblePreprocess)
+    list(APPEND Simulator_turn_signals_default_library_list "$<TARGET_OBJECTS:Simulator_turn_signals_default_default_XC8_assemblePreprocess>")
+endif()
+
+# Handle files with suffix [cC], for group default-XC8
+if(Simulator_turn_signals_default_default_XC8_FILE_TYPE_compile)
+add_library(Simulator_turn_signals_default_default_XC8_compile OBJECT ${Simulator_turn_signals_default_default_XC8_FILE_TYPE_compile})
+    Simulator_turn_signals_default_default_XC8_compile_rule(Simulator_turn_signals_default_default_XC8_compile)
+    list(APPEND Simulator_turn_signals_default_library_list "$<TARGET_OBJECTS:Simulator_turn_signals_default_default_XC8_compile>")
+endif()
+
+add_executable(Simulator_turn_signals_default_image_ilZPMVG9 ${Simulator_turn_signals_default_library_list})
+
+set_target_properties(Simulator_turn_signals_default_image_ilZPMVG9 PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${Simulator_turn_signals_default_output_dir})
+set_target_properties(Simulator_turn_signals_default_image_ilZPMVG9 PROPERTIES OUTPUT_NAME "default")
+set_target_properties(Simulator_turn_signals_default_image_ilZPMVG9 PROPERTIES SUFFIX ".elf")
+
+target_link_libraries(Simulator_turn_signals_default_image_ilZPMVG9 PRIVATE ${Simulator_turn_signals_default_default_XC8_FILE_TYPE_link})
+
+
+# Add the link options from the rule file.
+Simulator_turn_signals_default_link_rule(Simulator_turn_signals_default_image_ilZPMVG9)
+
+
+

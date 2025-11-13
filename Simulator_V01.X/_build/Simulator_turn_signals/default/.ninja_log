@@ -1,0 +1,23 @@
+# ninja log v7
+3	350	7847004544174760	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/device_config.c.p1	9a744421e62cda85
+8	423	7847004544324866	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/pin_manager.c.p1	9db00b12df03e364
+11	428	7847004544334935	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/tmr0.c.p1	f6ecac7b941a007c
+2	400	7847009155981024	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/main.c.p1	2ea71f694fa6e754
+6	439	7847004544174760	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/mcc.c.p1	d80656ed6aeac2fb
+5	439	7847004544174760	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/interrupt_manager.c.p1	51801860ea951a37
+13	441	7847004544362231	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/tmr1.c.p1	b14dd86a3b0d9b9
+400	1216	7847009159958024	D:/yiming/00work/Simulator_turn_signals.X/out/Simulator_turn_signals/default.elf	7fcb999718b6927d
+6	409	7847016056968960	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/device_config.c.p1	9a744421e62cda85
+14	462	7847016057101940	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/tmr0.c.p1	f6ecac7b941a007c
+9	487	7847016056968960	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/mcc.c.p1	d80656ed6aeac2fb
+4	500	7847016056968960	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/main.c.p1	2ea71f694fa6e754
+7	509	7847016056968960	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/interrupt_manager.c.p1	51801860ea951a37
+10	510	7847016057076112	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/pin_manager.c.p1	9db00b12df03e364
+17	510	7847016057123452	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/mcc_generated_files/tmr1.c.p1	b14dd86a3b0d9b9
+21	518	7847016057169290	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/simulator.c.p1	2bc8717260b085e4
+518	1366	7847016062110434	D:/yiming/00work/Simulator_turn_signals.X/out/Simulator_turn_signals/default.elf	349626be5e9ee937
+2	296	7847016902088567	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/main.c.p1	2ea71f694fa6e754
+296	1138	7847016905119462	D:/yiming/00work/Simulator_turn_signals.X/out/Simulator_turn_signals/default.elf	349626be5e9ee937
+21	476	7847029179107897	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/simulator.c.p1	2bc8717260b085e4
+8	484	7847029178967856	CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir/D_/yiming/00work/Simulator_turn_signals.X/main.c.p1	2ea71f694fa6e754
+484	1474	7847029183730015	D:/yiming/00work/Simulator_turn_signals.X/out/Simulator_turn_signals/default.elf	349626be5e9ee937

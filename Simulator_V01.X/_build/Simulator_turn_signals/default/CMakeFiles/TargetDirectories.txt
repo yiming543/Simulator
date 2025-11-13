@@ -1,0 +1,4 @@
+D:/yiming/00work/Simulator_turn_signals.X/_build/Simulator_turn_signals/default/CMakeFiles/Simulator_turn_signals_default_default_XC8_compile.dir
+D:/yiming/00work/Simulator_turn_signals.X/_build/Simulator_turn_signals/default/CMakeFiles/Simulator_turn_signals_default_image_ilZPMVG9.dir
+D:/yiming/00work/Simulator_turn_signals.X/_build/Simulator_turn_signals/default/CMakeFiles/edit_cache.dir
+D:/yiming/00work/Simulator_turn_signals.X/_build/Simulator_turn_signals/default/CMakeFiles/rebuild_cache.dir
